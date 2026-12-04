@@ -1,0 +1,1 @@
+{"meta":{"title":"AGIOne 模型与用量","description":"专门接入 AGIOne 模型的 Harness 插件：在「插件 → AGIOne 模型与用量」中保存 Model API Key 并读取模型目录（密钥由 Harness 保存，页面不回显），按平台发布的第一个协议导入，非公开模型需一次性授权签名查询。在会话「AGIOne」标签可手动查询当前模型 Key 的平台额度，并查看 Harness 本地记录的 AGIOne 词元和缓存用量。词元不等同于平台实扣。高级设置默认折叠，可切换可信的 AGIOne HTTPS 站点，或单独配置 System API 查看个人 Credits，无需网页登录。"}}

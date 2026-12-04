@@ -1,0 +1,3 @@
+- insert:
+    - id: agione-dsh
+      name: '@local/agione-dsh'

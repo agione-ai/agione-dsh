@@ -1,0 +1,13 @@
+node_modules/
+*.tgz
+*.log
+.env
+.env.*
+.npmrc
+.dsh/
+coverage/
+dist/
+*.pem
+*.key
+*.pfx
+*.p12
