@@ -1,13 +1,15 @@
-# AGIOne 模型与用量
+# AGIOne Models and Usage
 
-在 DeepSeek Harness 中接入 AGIOne 模型，查看当前模型密钥的可用额度和本会话的词元用量。
+Connect AGIOne models to DeepSeek Harness, check the quota for the key used by the current model, and see token and cache usage for the current session.
 
-## 插件能做什么
+## What the plugin does
 
-- **添加模型**：用 Model API Key（模型调用密钥）获取有权使用的模型，选中后添加到 Harness 的模型设置。插件按 AGIOne 发布的第一个协议导入；查不到或不支持时不导入。
-- **查当前 Key 额度**：在会话的「AGIOne」标签点击「刷新 Key 额度」，查看当前模型所用密钥的剩余额度和限制来源。不用发送消息，也不用配置 System API 凭据。
-- **看会话统计**：查看本会话的词元和缓存用量。这是 Harness 的本地统计，不是 AGIOne 的实际扣费。
+- **Add models.** Use your Model API Key to list the models you can access, then add the ones you want to Harness. The plugin uses the first protocol published by AGIOne and skips models if that protocol is unavailable or unsupported.
+- **Check key quota.** Open the **AGIOne** tab in a session and select **Refresh Key quota** to see the remaining quota and what limits it. You do not need to send a message or configure System API credentials.
+- **View session usage.** See token and cache usage recorded by Harness for the current session. These local figures are not AGIOne billing data.
 
-高级设置默认折叠。使用有查询权限的 System API 凭据，可查看个人 Credits（额度点数），也可按次授权查询非公开模型的协议。默认使用 `https://agione.pro`；切换到其他可信的 AGIOne HTTPS 站点时，不会迁移原站点的密钥。
+Advanced settings are collapsed by default. If you have System API credentials with the required permissions, you can check your personal Credits or authorize a one-time protocol lookup for a non-public model. The default site is `https://agione.pro`. Switching to another trusted AGIOne HTTPS site does not transfer keys from the original site.
 
-[安装说明](./安装说明.md) · [从源码打包](./打包说明.md)
+[Install the plugin](./INSTALL.md) · [Package from source](./PACKAGING.md)
+
+Download official installation packages from [AtomGit Releases](https://atomgit.com/agione-ai/agione-dsh/releases).

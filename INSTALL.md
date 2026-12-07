@@ -8,4 +8,4 @@ Download a `.tgz` package compatible with your version of DeepSeek Harness from 
 
 To upgrade, add the new package without uninstalling the previous version first. If you still see the old interface, save your work, quit Harness completely, and reopen it.
 
-To build your own installable package, see [Package the plugin](./打包说明.md).
+To build your own installable package, see [Package the plugin](./PACKAGING.md).

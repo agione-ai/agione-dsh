@@ -1,6 +1,6 @@
 # Package the AGIOne Plugin from Source
 
-If you only want to install the plugin, download the package attached to an AtomGit release. See the [installation guide](./安装说明.md). To package it yourself, you need Git, Node.js, and npm. The examples below use PowerShell.
+If you only want to install the plugin, download the package attached to an AtomGit release. See the [installation guide](./INSTALL.md). To package it yourself, you need Git, Node.js, and npm. The examples below use PowerShell.
 
 ## Package a Released Version
 
